@@ -1,49 +1,42 @@
 export default [
   {
+    title: "Search Engine - Inverted Index",
+    imgUrl: "./assets/inverted-index.png",
+    stack: ["C++", "STL", "Hash Tables", "File I/O", "OOP"],
+    link: "https://github.com/daniyal0506",
+    description:
+      "A full-featured search engine built from scratch using inverted index data structure with hash tables for efficient text retrieval. Implements advanced tokenization, stemming, and ranking algorithms to deliver fast and accurate search results across large document collections.",
+  },
+  {
+    title: "Huffman Encoding - File Compression",
+    imgUrl: "./assets/huffman.png",
+    stack: ["C++", "Binary Trees", "Priority Queues", "Algorithms", "File I/O"],
+    link: "https://github.com/daniyal0506",
+    description:
+      "A lossless file compression tool implementing Huffman Encoding algorithm with custom binary tree and priority queue structures. Achieves significant compression ratios by analyzing character frequencies and building optimal prefix-free codes for efficient data encoding and decoding.",
+  },
+  {
     title: "GradePulse",
     imgUrl: "./assets/gradepulse.png",
-    stack: ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+    stack: ["React", "Node.js", "PostgreSQL", "Express", "REST API", "JavaScript"],
     link: "https://gradepulse-frontend.vercel.app/",
     description:
-      "A website made using React that allow UIC students to view grade distribution for courses",
+      "A full-stack web application that aggregates and visualizes grade distribution data for UIC courses. Features an intuitive interface for students to compare course difficulty, instructor performance, and make data-driven decisions about their academic path. Built with RESTful API architecture and responsive design.",
   },
   {
     title: "Three Card Poker",
     imgUrl: "./assets/three-card-poker.png",
-    stack: ["Java", "JavaFX", "CSS", "Maven"],
+    stack: ["Java", "JavaFX", "Maven", "OOP", "Event-Driven Programming"],
     link: "https://github.com/daniyal0506/poker-java",
     description:
-      "Replica of the popular gambling game, Three Card Poker, made using Java and allows up to 4 players to play",
+      "An interactive desktop casino game featuring Three Card Poker with support for up to 4 players. Implements complete game logic including betting rounds, hand evaluation, and payout calculations. Features a polished JavaFX GUI with animations, sound effects, and real-time multiplayer gameplay.",
   },
   {
-    title: "Huffman Encoding - File Compression",
-    imgUrl: "./assets/huffman-coding.png",
-    stack: ["C++"],
-    link: "https://github/daniyal0506",
-    description:
-      "File compression app that compresses files using Huffman Encoding through priority queues and binary trees",
-  },
-  {
-    title: "Portfolio Website",
-    imgUrl: "./assets/portfolio-website.png",
-    stack: ["JavaScript", "Tailwind CSS", "React", "Vite"],
-    link: "https://github/daniyal0506",
-    description: "This portfolio website!",
-  },
-  {
-    title: "Pacman Python Turtle Game",
+    title: "Pacman Python Game",
     imgUrl: "./assets/pacman-turtle.png",
-    stack: ["Python"],
+    stack: ["Python", "Turtle Graphics", "Game Logic", "OOP", "Event Handling"],
     link: "https://github.com/daniyal0506/pacman-python-turtle",
     description:
-      "Replica of Pac-man game using Python Turtle and keyframe animations",
-  },
-  {
-    title: "Search Engine - Inverted Index",
-    imgUrl: "./assets/inverted-index.png",
-    stack: ["C++"],
-    link: "https://github.com/daniyal0506",
-    description:
-      "Small scale search engine that uses inverted index to minimize search time",
+      "A faithful recreation of the classic Pac-Man arcade game using Python Turtle graphics library. Features intelligent ghost AI with different behavior patterns, collision detection, score tracking, and multiple levels with increasing difficulty. Includes smooth animations and responsive keyboard controls for an authentic retro gaming experience.",
   },
 ];

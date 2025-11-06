@@ -2,7 +2,7 @@ export default [
   {
     year: "June 2025",
     title: "Associate Developer",
-    duration: "3 months",
+    duration: "Present",
     location: "Health Care Service Corporation",
     details:
       "Currently working as an Associate Developer at Health Care Service Corporation.",

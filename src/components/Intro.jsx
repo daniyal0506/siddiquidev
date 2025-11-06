@@ -22,8 +22,11 @@ function Intro() {
           <h1 className="text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 text-transparent bg-clip-text">
             Daniyal Siddiqui
           </h1>
-          <p className="text-xl text-gray-600 dark:text-gray-300 mb-6">
-            Software Engineer
+          <p className="text-xl text-gray-600 dark:text-gray-300 mb-2">
+            Backend Software Engineer
+          </p>
+          <p className="text-lg text-blue-600 dark:text-blue-400 font-semibold mb-6">
+            Java | Spring Boot | Microservices
           </p>
           <div className="flex justify-center space-x-4 mb-8">
             <a
@@ -45,21 +48,26 @@ function Intro() {
           </div>
         </div>
 
-        <div className="space-y-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-2xl mx-auto">
-          <p>
-            Software Engineer based in Chicago with a passion for building things 
-            that make life easier (or at least less annoying). I love solving 
-            real-world problems through clean, efficient code and am always on 
-            the lookout for new tools, tech, and challenges to level up my skills.
+        <div className="space-y-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-xl font-medium text-gray-800 dark:text-gray-100">
+            Backend Software Engineer specializing in building scalable, high-performance
+            systems with Java and Spring Boot
           </p>
           <p>
-            I enjoy learning fast, collaborating with smart people, and turning 
-            ideas into working products. Whether it's a new framework or an 
-            obscure bug, I'm always curious and up for the challenge.
+            Based in Chicago, I architect and develop robust microservices that handle
+            millions of transactions. With expertise in Java, Spring Boot, and distributed
+            systems, I focus on writing clean, maintainable code that scales efficiently
+            and delivers real business value.
           </p>
           <p>
-            Let's connect! I'm always open to talking tech, growth, and what's 
-            next in the world of software.
+            My experience includes optimizing claims processing systems at Health Care Service
+            Corporation, where I enhanced 10+ microservices, achieved 100% test coverage,
+            and reduced deployment times by 30% through automated CI/CD pipelines.
+          </p>
+          <p>
+            I'm passionate about performance optimization, test-driven development, and
+            building systems that are reliable, maintainable, and battle-tested in production.
+            Always eager to tackle complex technical challenges and collaborate with talented teams.
           </p>
         </div>
       </div>
